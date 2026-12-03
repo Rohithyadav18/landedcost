@@ -138,7 +138,6 @@ src/landedcost/
   cli.py         typer commands
 data/            committed sample inputs (seed 7) and truth.json
 tests/           pytest suite
-.github/workflows/ci.yml
 ```
 
 ## License
